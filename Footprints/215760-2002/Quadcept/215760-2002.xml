@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--/15560401/1835565/2.50/2/2/Connector/-->
+<quadcept_library>
+  <setting unit="mil" />
+  <textstyle name="Default" height="47.244094488189" strokewidth="7.8740157480315" charwidth="47.244094488189" />
+  <textstyle name="Dimension" height="19.6850393700787" strokewidth="0" charwidth="19.6850393700787" />
+  <textstyle name="H127W0635TH00762" height="50" strokewidth="3" charwidth="25" />
+  <textstyle name="H15W15TH02" height="59.0551181102362" strokewidth="7.8740157480315" charwidth="59.0551181102362" />
+  <padstyle name="c152_h102" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="40.15748031496">
+    <padshape layer="TOP" shape="round" width="59.842519685039" height="59.842519685039" />
+    <padshape layer="TOP_SOLDER_MASK" shape="round" width="67.71653543307" height="67.71653543307" />
+    <padshape layer="INNER" shape="round" width="59.842519685039" height="59.842519685039" />
+    <padshape layer="BOTTOM" shape="round" width="59.842519685039" height="59.842519685039" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="round" width="67.71653543307" height="67.71653543307" />
+  </padstyle>
+  <padstyle name="c300_h300" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="118.11023622047">
+    <padshape layer="TOP" shape="round" width="118.11023622047" height="118.11023622047" />
+    <padshape layer="TOP_SOLDER_MASK" shape="round" width="125.9842519685" height="125.9842519685" />
+    <padshape layer="INNER" shape="round" width="118.11023622047" height="118.11023622047" />
+    <padshape layer="BOTTOM" shape="round" width="118.11023622047" height="118.11023622047" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="round" width="125.9842519685" height="125.9842519685" />
+  </padstyle>
+  <padstyle name="s152_h102" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="40.15748031496">
+    <padshape layer="TOP" shape="square" width="59.842519685039" height="59.842519685039" />
+    <padshape layer="TOP_SOLDER_MASK" shape="square" width="67.71653543307" height="67.71653543307" />
+    <padshape layer="INNER" shape="round" width="59.842519685039" height="59.842519685039" />
+    <padshape layer="BOTTOM" shape="square" width="59.842519685039" height="59.842519685039" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="square" width="67.71653543307" height="67.71653543307" />
+  </padstyle>
+  <footprint name="215760-YY02" originx="0" originy="0" pickpointx="0" pickpointy="0">
+    <pcbpin number="1" name="1" style="s152_h102" originx="0" originy="0" rotation="90" />
+    <pcbpin number="2" name="2" style="c152_h102" originx="-118.11023622047" originy="0" rotation="90" />
+    <pcbpin number="3" name="3" style="c300_h300" originx="-59.055118110235" originy="-169.29133858268" rotation="90" />
+    <line layer="TOP_ASSEMBLY" originx="-193.89763779527" originy="37.59842519685" endx="75.787401574802" endy="37.59842519685" width="4.9999999999999" />
+    <line layer="TOP_ASSEMBLY" originx="75.787401574802" originy="37.59842519685" endx="75.787401574802" endy="-352.55905511811" width="4.9999999999999" />
+    <line layer="TOP_ASSEMBLY" originx="75.787401574802" originy="-352.55905511811" endx="-193.89763779527" endy="-352.55905511811" width="4.9999999999999" />
+    <line layer="TOP_ASSEMBLY" originx="-193.89763779527" originy="-352.55905511811" endx="-193.89763779527" endy="37.59842519685" width="4.9999999999999" />
+    <line layer="TOP_SILKSCREEN" originx="-193.89763779527" originy="37.59842519685" endx="75.787401574802" endy="37.59842519685" width="4.9999999999999" />
+    <line layer="TOP_SILKSCREEN" originx="75.787401574802" originy="37.59842519685" endx="75.787401574802" endy="-352.55905511811" width="4.9999999999999" />
+    <line layer="TOP_SILKSCREEN" originx="75.787401574802" originy="-352.55905511811" endx="-193.89763779527" endy="-352.55905511811" width="4.9999999999999" />
+    <line layer="TOP_SILKSCREEN" originx="-193.89763779527" originy="-352.55905511811" endx="-193.89763779527" endy="37.59842519685" width="4.9999999999999" />
+    <line layer="TOP_SILKSCREEN" originx="137.79527559055" originy="19.685039370078" endx="137.79527559055" endy="-19.685039370078" width="4.9999999999999" />
+    <line layer="TOP_SILKSCREEN" originx="137.79527559055" originy="-19.685039370078" endx="98.425196850392" endy="0" width="4.9999999999999" />
+    <line layer="TOP_SILKSCREEN" originx="98.425196850392" originy="0" endx="137.79527559055" endy="19.685039370078" width="4.9999999999999" />
+    <line layer="TOP_ASSEMBLY" originx="137.79527559055" originy="19.685039370078" endx="137.79527559055" endy="-19.685039370078" width="4.9999999999999" />
+    <line layer="TOP_ASSEMBLY" originx="137.79527559055" originy="-19.685039370078" endx="98.425196850392" endy="0" width="4.9999999999999" />
+    <line layer="TOP_ASSEMBLY" originx="98.425196850392" originy="0" endx="137.79527559055" endy="19.685039370078" width="4.9999999999999" />
+    <line layer="TOP_PLACE_BOUND" originx="-243.89763779527" originy="87.598425196849" endx="125.7874015748" endy="87.598425196849" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="125.7874015748" originy="87.598425196849" endx="125.7874015748" endy="-402.55905511811" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="125.7874015748" originy="-402.55905511811" endx="-243.89763779527" endy="-402.55905511811" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="-243.89763779527" originy="-402.55905511811" endx="-243.89763779527" endy="87.598425196849" width="1.9685039370079" />
+  </footprint>
+  <symbol name="215760-2002" originx="0" originy="0">
+    <line originx="200" originy="100" endx="600" endy="100" width="0" />
+    <line originx="600" originy="-200" endx="600" endy="100" width="0" />
+    <line originx="600" originy="-200" endx="200" endy="-200" width="0" />
+    <line originx="200" originy="100" endx="200" endy="-200" width="0" />
+    <sympin number="1" originx="200" originy="-100" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-100" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="1" />
+      <text name="pindes" originx="140" originy="-80" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="1" />
+    </sympin>
+    <sympin number="2" originx="200" originy="0" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="0" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="2" />
+      <text name="pindes" originx="140" originy="20" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="2" />
+    </sympin>
+  </symbol>
+  <component name="215760-2002" designatorprefix="J" height="231.10236220472" footprint="215760-YY02">
+    <comppin designator="1" sympin="1" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="1" />
+    <comppin designator="2" sympin="2" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="2" />
+    <attached_symbol gate="1" name="215760-2002" />
+    <pinmap designator="1" footprintpin="1" />
+    <pinmap designator="2" footprintpin="2" />
+    <text name="Datasheet" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://www.molex.com/pdm_docs/sd/2157601002_sd.pdf" />
+    <text name="Description" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="Micro-Fit+ Right-Angle Header, 3.00mm Pitch, Single Row, 2 Circuits,  UL 94V-0, Glow-Wire Capable, Black" />
+    <text name="Mouser Part Number" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="538-215760-2002" />
+    <text name="Mouser Price/Stock" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://www.mouser.co.uk/ProductDetail/Molex/215760-2002?qs=pBJMDPsKWf0PMPDs4FPHmQ%3D%3D" />
+    <text name="Manufacturer_Name" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="Molex" />
+    <text name="Manufacturer_Part_Number" originx="650" originy="200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="215760-2002" />
+  </component>
+</quadcept_library>

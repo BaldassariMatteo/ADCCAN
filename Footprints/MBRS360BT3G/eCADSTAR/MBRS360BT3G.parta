@@ -1,0 +1,66 @@
+(Japanese_coding: sjis)
+(function "ECS_225029"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2015-09-01-16:33:10)
+    (utime 2025-01-22-16:53:39)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "MBRS360BT3G")
+)
+
+
+(pinAssign "ECS_225029"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2015-09-01-16:33:10)
+    (utime 2025-01-22-16:53:39)
+    (interface
+        (port "1" (symbPinId 1) (portName "K") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "A") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_225029")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "MBRS360BT3G")
+)
+
+
+(part "MBRS360BT3G"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2015-09-01-16:33:10)
+    (utime 2025-01-22-16:53:39)
+    (packageRef "MBRS360BT3G")
+    (pinAssignRef "ECS_225029")
+    (interface
+        (port "1" (symbPinId 1) (portName "K") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "A") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "D")
+    (property "description" "Small Compact Surface Mountable Package with J-Bend Leads; Rectangular Package for Automated Handling; Highly Stable Oxide Passivated Junction; Excellent Ability to Withstand Reverse Avalanche Energy Transients; Guardring for Stress Protection Mechanical Characteristics:; Case: Epoxy, Molded, Epoxy Meets UL94, VO; Weight: 217 mg (approximately); Finish: All External Surfaces Corrosion Resistant and Terminal Leads are Readily Solderable; Lead and Mounting Surface Temperature for Soldering Purposes: 260 C Max")
+    (property "Mouser_Part_Number" "863-MBRS360BT3G")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi/MBRS360BT3G?qs=S9Eyls9TyKbavyAAp37J%252Bg%3D%3D")
+    (property "Manufacturer_Name" "onsemi")
+    (property "Manufacturer_Part_Number" "MBRS360BT3G")
+    (property "Datasheet_Link" "https://www.onsemi.com/pub/Collateral/MBRS360T3-D.PDF")
+    (property "compAreaTopHeight" 2.47)
+)
+
+

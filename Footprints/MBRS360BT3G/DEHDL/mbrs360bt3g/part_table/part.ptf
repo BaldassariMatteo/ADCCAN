@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'MBRS360BT3G'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "onsemi", "MBRS360BT3G" (!) = "", "DIOM5436X247N", "Diodes Moulded", "863-MBRS360BT3G", "https://www.mouser.co.uk/ProductDetail/onsemi/MBRS360BT3G?qs=S9Eyls9TyKbavyAAp37J%252Bg%3D%3D", "Small Compact Surface Mountable Package with J-Bend Leads; Rectangular Package for Automated Handling; Highly Stable Oxide Passivated Junction; Excellent Ability to Withstand Reverse Avalanche Energy Transients; Guardring for Stress Protection Mechanical Characteristics:; Case: Epoxy, Molded, Epoxy Meets UL94, VO; Weight: 217 mg (approximately); Finish: All External Surfaces Corrosion Resistant and Terminal Leads are Readily Solderable; Lead and Mounting Surface Temperature for Soldering Purposes: 260 C Max", "https://www.onsemi.com/pub/Collateral/MBRS360T3-D.PDF", "2.47 mm"
+END_PART
+
+END.

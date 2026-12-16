@@ -1,0 +1,70 @@
+(Japanese_coding: sjis)
+(function "ECS_807765"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2018-05-08-14:30:09)
+    (utime 2025-06-29-11:12:54)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+        (port "3" (symbPinId 3) (portType INOUT))
+    )
+    (property "symbolName" "IPD50N06S4L12ATMA2")
+)
+
+
+(pinAssign "ECS_807765"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2018-05-08-14:30:09)
+    (utime 2025-06-29-11:12:54)
+    (interface
+        (port "1" (symbPinId 1) (portName "G") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "D") (portType INOUT))
+        (port "3" (symbPinId 3) (portName "S") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_807765")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+                (port "3" (match "3"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "IPD50N06S4L12ATMA2")
+)
+
+
+(part "IPD50N06S4L12ATMA2"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2018-05-08-14:30:09)
+    (utime 2025-06-29-11:12:54)
+    (packageRef "IPD50N06S4L12ATMA2")
+    (pinAssignRef "ECS_807765")
+    (interface
+        (port "1" (symbPinId 1) (portName "G") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "D") (portType INOUT))
+        (port "3" (symbPinId 3) (portName "S") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "YES")
+    (property "refDesPrefix" "Q")
+    (property "description" "60V, N-Ch, 12 m max, Automotive MOSFET, DPAK, OptiMOS-T2")
+    (property "Mouser_Part_Number" "726-IPD50N06S4L12ATM")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IPD50N06S4L12ATMA2?qs=OwbwYO03UsLkML6Aev1Vcw%3D%3D")
+    (property "Manufacturer_Name" "Infineon")
+    (property "Manufacturer_Part_Number" "IPD50N06S4L12ATMA2")
+    (property "Datasheet_Link" "")
+    (property "compAreaTopHeight" 2.5)
+)
+
+

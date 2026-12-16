@@ -1,0 +1,9 @@
+Manufacturer=Molex
+PartNumber=215760-2002
+PartCategory=Connector
+PackageCategory=Other
+PinCount=2
+Version=2.1
+Released=2021-12-09 17:27:31
+Downloaded=2026-11-16 17:22:55
+3D=Y

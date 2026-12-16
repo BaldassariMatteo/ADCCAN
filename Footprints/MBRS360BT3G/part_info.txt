@@ -1,0 +1,9 @@
+Manufacturer=onsemi
+PartNumber=MBRS360BT3G
+PartCategory=Diode
+PackageCategory=Diodes Moulded
+PinCount=2
+Version=3.3
+Released=2015-09-01 16:33:10
+Downloaded=2026-11-18 20:39:20
+3D=Y

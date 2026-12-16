@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "212528-0401"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2022-10-24-17:52:53)
+    (mountForm default
+        (footprintRef "212528-04YY_1")
+        (spec "System")
+    )
+)

@@ -1,0 +1,16 @@
+.215760-2002 :1 ;Micro-Fit+ Right-Angle Header, 3.00mm Pitch, Single Row, 2 Circuits,  UL 94V-0, Glow-Wire Capable, Black
+"215760-YY02"
+*STM J
+*NGS
+*PLB 1="1" 2="2"
+*MXP 3
+*DFN 215760-2002
+~!Mouser Part Number (538-215760-2002)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Molex/215760-2002?qs=pBJMDPsKWf0PMPDs4FPHmQ%3D%3D)
+~!Manufacturer_Name (Molex)
+~!Manufacturer_Part_Number (215760-2002)
+~!Link Datasheet (https://www.molex.com/pdm_docs/sd/2157601002_sd.pdf)
+~!Height (5.87mm)
+~!3D_Model (215760-2002)
+"215760-2002"
+1.1!U 2.1!U 

@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '215760_2002'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Molex", "215760-2002" (!) = "", "215760-YY02", "Other", "538-215760-2002", "https://www.mouser.co.uk/ProductDetail/Molex/215760-2002?qs=pBJMDPsKWf0PMPDs4FPHmQ%3D%3D", "Micro-Fit+ Right-Angle Header, 3.00mm Pitch, Single Row, 2 Circuits,  UL 94V-0, Glow-Wire Capable, Black", "https://www.molex.com/pdm_docs/sd/2157601002_sd.pdf", "5.87 mm"
+END_PART
+
+END.

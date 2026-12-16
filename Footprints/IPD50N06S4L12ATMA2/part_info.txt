@@ -1,0 +1,9 @@
+Manufacturer=Infineon
+PartNumber=IPD50N06S4L12ATMA2
+PartCategory=MOSFET (N-Channel)
+PackageCategory=Other
+PinCount=3
+Version=2.18
+Released=2018-05-08 14:30:09
+Downloaded=2026-10-29 17:28:55
+3D=Y

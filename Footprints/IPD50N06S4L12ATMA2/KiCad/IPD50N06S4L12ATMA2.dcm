@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP IPD50N06S4L12ATMA2
+D 60V, N-Ch, 12 m max, Automotive MOSFET, DPAK, OptiMOS-T2
+K
+F 
+$ENDCMP
+#
+#End Doc Library

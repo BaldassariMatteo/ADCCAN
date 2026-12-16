@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "IPD50N06S4L12ATMA2"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2021-04-02-09:13:04)
+    (mountForm default
+        (footprintRef "IPD50N06S4L12ATMA2")
+        (spec "System")
+    )
+)

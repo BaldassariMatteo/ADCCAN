@@ -1,0 +1,16 @@
+.IPD50N06S4L12ATMA2 :1 ;60V, N-Ch, 12 m max, Automotive MOSFET, DPAK, OptiMOS-T2
+IPD50N06S4L12ATMA2
+*STM Q
+*NGS
+*PLB 1="G" 2="D" 3="S"
+*MXP 3
+*DFN IPD50N06S4L12ATMA2
+~!Mouser Part Number (726-IPD50N06S4L12ATM)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IPD50N06S4L12ATMA2?qs=OwbwYO03UsLkML6Aev1Vcw%3D%3D)
+~!Manufacturer_Name (Infineon)
+~!Manufacturer_Part_Number (IPD50N06S4L12ATMA2)
+~!Link Datasheet (-)
+~!Height (2.5mm)
+~!3D_Model (IPD50N06S4L12ATMA2)
+IPD50N06S4L12ATMA2
+1.1!U 2.1!U 3.1!U 

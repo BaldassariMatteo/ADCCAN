@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'SMBJ18A'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "LITTELFUSE", "SMBJ18A" (!) = "", "DIONM5436X261N", "Diodes Moulded Non Polarised", "576-SMBJ18A", "https://www.mouser.co.uk/ProductDetail/Littelfuse/SMBJ18A?qs=zHiv0nsVGmq6qhYJ9exSJA%3D%3D", "Littelfuse SMBJ18A Uni-Directional TVS Diode, 600W peak, 2-Pin DO-214AA", "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smbj_datasheet.pdf.pdf", "2.61 mm"
+END_PART
+
+END.

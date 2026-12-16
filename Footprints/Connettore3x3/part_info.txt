@@ -1,0 +1,9 @@
+Manufacturer=Molex
+PartNumber=212528-0601
+PartCategory=Connector
+PackageCategory=Other
+PinCount=6
+Version=4.1
+Released=2020-09-27 19:37:58
+Downloaded=2026-11-16 17:27:39
+3D=Y
