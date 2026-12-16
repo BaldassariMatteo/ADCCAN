@@ -1,4 +1,4 @@
-# etel-ADCCAN_26-27
+#ADCCAN
 
 The **ADCCAN** is a distributed data acquisition board whose purpose is to interface with onboard sensors, execute signal conditioning and low-side power actuation and broadcast frames over the vehicle's CAN bus.
 
