@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "E-Team-footprint") (type "KiCad") (uri "C:/Users/balda/Downloads/E-Team-footprint.pretty (1)/E-Team-footprint.pretty") (options "") (descr ""))
+	(lib (name "Serigrafie") (type "KiCad") (uri "C:/Users/balda/OneDrive - University of Pisa/Backup/Desktop/E-Team/ADCCAN/Impronte/Serigrafie.pretty") (options "") (descr ""))
+)
